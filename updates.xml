@@ -4,5 +4,5 @@
     <url>https://github.com/12Alex30/Jurnal-ECP-Admin-Release/releases/download/1.0.1/JurnalECP_Admin_Setup_1.0.1.exe</url>
     <changelog>https://github.com/12Alex30/Jurnal-ECP-Admin-Release/releases/tag/1.0.1</changelog>
     <mandatory>false</mandatory>
-    <args>/VERYSILENT /SUPPRESSMSGBOXES /NORESTART</args>
+   
 </item>
